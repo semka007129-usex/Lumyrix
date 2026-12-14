@@ -1,0 +1,96 @@
+ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ LUMYRIX
+© 2026 mrsemkaz. Все права защищены.
+
+1. Правообладатель
+Автором и единственным правообладателем программы Lumyrix является mrsemkaz (Telegram @mrsemkaz, Discord mrsemkaz, e-mail semka007129@gmail.com). Программа разработана автором с применением инструментов на основе нейросетей; все права на программу как на результат работы принадлежат правообладателю.
+Исключительные права принадлежат правообладателю на всю программу целиком: исполняемые файлы, исходный код, интерфейс и дизайн, тексты, иконки, названия режимов, документацию и последующие версии. Программа охраняется законодательством об авторском праве и международными договорами (в том числе Бернской конвенцией).
+
+2. Лицензия
+Программа распространяется бесплатно по закрытой (проприетарной) лицензии. Пользователь получает неисключительное, непередаваемое, бесплатное право использовать программу на условиях этого соглашения. Программа не продаётся — передаётся только право её использования; все права, прямо не предоставленные соглашением, сохраняются за правообладателем.
+
+3. Что разрешено
+ • Установить или скопировать программу на свой компьютер.
+ • Использовать программу на своём компьютере в личных некоммерческих целях.
+ • Создавать и сохранять собственные режимы и настройки для личного использования.
+ • Удалить программу в любое время.
+
+4. Что запрещено
+Без предварительного письменного разрешения правообладателя запрещается:
+ • Любое коммерческое использование программы, в том числе в организациях, при оказании платных услуг или для извлечения прибыли иным способом.
+ • Продажа, сдача в аренду, распространение за плату, включение программы в платные продукты, сборки, сервисы и наборы программ.
+ • Распространение, публикация, размещение в открытом доступе и передача копий программы или её частей третьим лицам. Распространять программу вправе только правообладатель.
+ • Изменение, модификация, адаптация программы и создание на её основе производных работ.
+ • Декомпиляция, дизассемблирование, обратная разработка, извлечение и использование исходного кода, ресурсов и алгоритмов программы.
+ • Удаление или изменение сведений об авторстве, знаков охраны авторского права и текста этого соглашения.
+ • Использование названия и логотипа Lumyrix для своих продуктов и выдача программы за свою.
+
+5. Исходный код
+Исходный код Lumyrix является конфиденциальной собственностью правообладателя, не публикуется и не передаётся пользователям. Получение доступа к исходному коду любым способом не даёт никаких прав на его использование, копирование, изменение или распространение.
+
+6. Конфиденциальность
+Программа работает локально, не требует интернета и не собирает, не отправляет и не продаёт ваши данные. Настройки хранятся только на вашем компьютере (%LocalAppData%\Lumyrix).
+
+7. Отказ от гарантий и ограничение ответственности
+Программа предоставляется «как есть», без каких-либо гарантий. Программа изменяет цветопередачу экрана (гамма-коррекция видеокарты, цветовые фильтры Windows) и аппаратную яркость поддерживаемых мониторов. Все изменения обратимы: их можно отменить кнопкой «Сброс», сочетанием клавиш Ctrl+Alt+R или закрытием программы. Правообладатель не несёт ответственности за прямой или косвенный ущерб, сбои в работе компьютера или оборудования, возникшие в результате использования или невозможности использования программы.
+Программа не является медицинским изделием. Режимы для людей с нарушениями цветовосприятия и режимы «заботы о глазах» носят вспомогательный характер и не заменяют консультацию специалиста.
+
+8. Прекращение действия
+Соглашение действует с момента установки или первого запуска программы. При нарушении любого из его условий право использования прекращается автоматически: программу и все её копии нужно удалить. Правообладатель вправе защищать свои права в порядке, предусмотренном законодательством, в том числе требовать прекращения нарушения и возмещения убытков.
+
+9. Сторонние компоненты
+Программа использует платформу .NET (Microsoft, лицензия MIT) и стандартные компоненты Windows (GDI, Magnification API, DDC/CI, WMI). Microsoft, Windows и другие названия являются товарными знаками их владельцев; права на них этим соглашением не затрагиваются.
+
+10. Разрешения и связь
+По вопросам использования, распространения, сотрудничества и получения разрешений обращайтесь к правообладателю: Telegram @mrsemkaz, Discord mrsemkaz, e-mail semka007129@gmail.com.
+
+Устанавливая, копируя или используя Lumyrix, вы принимаете условия этого соглашения. Если вы с ними не согласны, не устанавливайте и не используйте программу.
+
+
+==========================================================================================
+
+LUMYRIX END USER LICENSE AGREEMENT
+© 2026 mrsemkaz. All rights reserved.
+
+1. Copyright holder
+The author and sole copyright holder of Lumyrix is mrsemkaz (Telegram @mrsemkaz, Discord mrsemkaz, e-mail semka007129@gmail.com). The program was developed by the author using neural-network-based tools; all rights to the program as a result of this work belong to the copyright holder.
+The exclusive rights cover the entire program: executable files, source code, interface and design, texts, icons, mode names, documentation and future versions. The program is protected by copyright laws and international treaties (including the Berne Convention).
+
+2. License
+The program is distributed free of charge under a closed (proprietary) license. The user receives a non-exclusive, non-transferable, free right to use the program under the terms of this agreement. The program is licensed, not sold; all rights not expressly granted by this agreement are reserved by the copyright holder.
+
+3. What you may do
+ • Install or copy the program to your own computer.
+ • Use the program on your own computer for personal, non-commercial purposes.
+ • Create and save your own modes and settings for personal use.
+ • Uninstall the program at any time.
+
+4. What is prohibited
+Without prior written permission of the copyright holder it is prohibited to:
+ • Use the program commercially in any way, including in organizations, to provide paid services or to make a profit in any other way.
+ • Sell, rent, distribute for a fee, or include the program in paid products, bundles, services or software packs.
+ • Distribute, publish, make publicly available or transfer copies of the program or its parts to third parties. Only the copyright holder may distribute the program.
+ • Change, modify or adapt the program, or create derivative works based on it.
+ • Decompile, disassemble, reverse engineer, extract or use the source code, resources and algorithms of the program.
+ • Remove or alter authorship information, copyright notices and the text of this agreement.
+ • Use the Lumyrix name and logo for your own products or present the program as your own.
+
+5. Source code
+The source code of Lumyrix is confidential property of the copyright holder; it is not published or provided to users. Gaining access to the source code by any means grants no rights to use, copy, modify or distribute it.
+
+6. Privacy
+The program works locally, needs no internet connection and does not collect, send or sell your data. Settings are stored only on your computer (%LocalAppData%\Lumyrix).
+
+7. Disclaimer of warranty and limitation of liability
+The program is provided "as is" without any warranties. The program changes the screen's color output (graphics card gamma correction, Windows color filters) and the hardware brightness of supported monitors. All changes are reversible: undo them with the "Reset" button, the Ctrl+Alt+R shortcut or by closing the program. The copyright holder is not liable for any direct or indirect damage or computer or hardware malfunction resulting from the use of or inability to use the program.
+The program is not a medical device. Modes for people with color vision deficiency and "eye care" modes are assistive only and do not replace advice from a specialist.
+
+8. Termination
+This agreement is effective from the moment the program is installed or first run. If any of its terms is violated, the right to use the program terminates automatically, and the program and all its copies must be deleted. The copyright holder may protect their rights as provided by law, including demanding that the violation stop and claiming damages.
+
+9. Third-party components
+The program uses the .NET platform (Microsoft, MIT license) and standard Windows components (GDI, Magnification API, DDC/CI, WMI). Microsoft, Windows and other names are trademarks of their respective owners; rights to them are not affected by this agreement.
+
+10. Permissions and contact
+For questions about use, distribution, cooperation and permissions, contact the copyright holder: Telegram @mrsemkaz, Discord mrsemkaz, e-mail semka007129@gmail.com.
+
+By installing, copying or using Lumyrix you accept the terms of this agreement. If you do not accept them, do not install or use the program.
